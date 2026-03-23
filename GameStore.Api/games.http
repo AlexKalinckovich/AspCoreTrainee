@@ -1,0 +1,7 @@
+# Get all games
+GET http://localhost:5084/games
+
+
+###
+#Get game by id
+GET http://localhost:5084/games/1
